@@ -1,0 +1,14 @@
+C:\ProgramacionCS\EjercicioIf\bin\Debug\net10.0\EjercicioIf.exe
+C:\ProgramacionCS\EjercicioIf\bin\Debug\net10.0\EjercicioIf.deps.json
+C:\ProgramacionCS\EjercicioIf\bin\Debug\net10.0\EjercicioIf.runtimeconfig.json
+C:\ProgramacionCS\EjercicioIf\bin\Debug\net10.0\EjercicioIf.dll
+C:\ProgramacionCS\EjercicioIf\bin\Debug\net10.0\EjercicioIf.pdb
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.AssemblyInfoInputs.cache
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.AssemblyInfo.cs
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.csproj.CoreCompileInputs.cache
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.dll
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\refint\EjercicioIf.dll
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.pdb
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\EjercicioIf.genruntimeconfig.cache
+C:\ProgramacionCS\EjercicioIf\obj\Debug\net10.0\ref\EjercicioIf.dll

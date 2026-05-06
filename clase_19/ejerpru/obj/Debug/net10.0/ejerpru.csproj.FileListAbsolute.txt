@@ -1,0 +1,14 @@
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\bin\Debug\net10.0\ejerpru.exe
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\bin\Debug\net10.0\ejerpru.deps.json
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\bin\Debug\net10.0\ejerpru.runtimeconfig.json
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\bin\Debug\net10.0\ejerpru.dll
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\bin\Debug\net10.0\ejerpru.pdb
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.AssemblyInfoInputs.cache
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.AssemblyInfo.cs
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.csproj.CoreCompileInputs.cache
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.dll
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\refint\ejerpru.dll
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.pdb
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ejerpru.genruntimeconfig.cache
+C:\Users\Acer V16 iA\Documents\intpro3\clase_19\ejerpru\obj\Debug\net10.0\ref\ejerpru.dll

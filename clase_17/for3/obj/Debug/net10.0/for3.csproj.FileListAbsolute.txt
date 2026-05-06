@@ -1,0 +1,14 @@
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\bin\Debug\net10.0\for3.exe
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\bin\Debug\net10.0\for3.deps.json
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\bin\Debug\net10.0\for3.runtimeconfig.json
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\bin\Debug\net10.0\for3.dll
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\bin\Debug\net10.0\for3.pdb
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.AssemblyInfoInputs.cache
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.AssemblyInfo.cs
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.csproj.CoreCompileInputs.cache
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.dll
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\refint\for3.dll
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.pdb
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\for3.genruntimeconfig.cache
+C:\Users\Acer V16 iA\Documents\intpro3\clase_17\for3\obj\Debug\net10.0\ref\for3.dll
